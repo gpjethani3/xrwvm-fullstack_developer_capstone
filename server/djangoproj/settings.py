@@ -37,6 +37,10 @@ REST_FRAMEWORK = {
 
 # Application definition
 
+CSRF_TRUSTED_ORIGINS = [
+    "https://girishjethan-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai"
+]
+
 INSTALLED_APPS = [
     'djangoapp.apps.DjangoappConfig',
     'django.contrib.admin',
